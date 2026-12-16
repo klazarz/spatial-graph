@@ -2,20 +2,22 @@
 
 ## Introduction
 
-You can analyze, query, and visualize the RDF graph built from the Moviestream RDF file in a notebook paragraph. This section explains the steps to create a notebook in Graph Studio and how to get started executing SPARQL queries on the RDF graph.
+You can analyze, query, and visualize the RDF graph built from the Moviestream RDF file in a notebook. This section explains the steps to create a notebook in Graph Studio and how to get started executing SPARQL queries on the RDF graph.
 
 Estimated Time: 10 minutes
 
 ### Objectives
+
 - Create a Notebook in Graph Studio
 - Import a Notebook in Graph Studio
 - Use RDF Interpreter in Notebook paragraph
 - Query and Analyze the RDF Graph
 
 ### Prerequisites
+
   This lab assumes you have:
   - Oracle Cloud Account
-  - Provisioned Autonomous Database-Shared instance
+  - Provisioned Autonomous AI Database instance
   - A database user with the correct roles and privileges for working with Graph Studio, which can be achieved with successfully completing Lab 2
 
 ## Task 1: Import the notebook (Option A)
@@ -23,21 +25,22 @@ Estimated Time: 10 minutes
 The instructions below show you how to create each notebook paragraph, execute it, and change default visualization settings as needed.  
 First **import** the sample notebook and then execute the relevant paragraph for each step in task 3.   
 
-1. Download the exported notebook using this [link](https://c4u04.objectstorage.us-ashburn-1.oci.customer-oci.com/p/EcTjWk2IuZPZeNnD_fYMcgUhdNDIDA6rt9gaFj_WZMiL7VvxPBNMY60837hu5hga/n/c4u04/b/livelabsfiles/o/data-management-library-files/INTRO_SPARQL.dsnb).
+1. Download the exported notebook using this [link](https://objectstorage.us-ashburn-1.oraclecloud.com/p/4Au3jJ-t8Wtw3LWyYsDMqQk2FdlXDvXCb1MYRS0J6P4QS-GCrv2YNOolWdtFMLZq/n/c4u04/b/livelabsfiles/o/data-management-library-files/INTRO_SPARQL.dsnb).
 
 2. Click the **Notebooks** menu icon and then on the **Import Notebook** icon on the top right.  
 
+    ![Navigate to the Notebook page](images/menu-notebook.png " ")  
     ![Import button to import the notebook](images/import-notebook.png " ")  
 
 3. Drag the downloaded file or navigate to the correct folder and select it for upload. Click **Import**. 
       
-    ![ALT text is not available for this image](images/choose-exported-file.png " ")  
+    ![Upload notebook file](images/choose-exported-file.png " ")  
 
 4. Once imported it should open in Graph Studio.  
 
     ![The imported notebook will open](images/open-notebook.png " ")  
 
-    You can execute the paragraphs in sequence and experiment with visualizations settings as described in **Task 2** below.  
+    You can execute the paragraphs in sequence and experiment with visualizations settings as described in **Task 3** below.  
 
 ## Task 2: Create a Notebook in Graph Studio (Option B)
 
@@ -374,7 +377,7 @@ But, if your account has more than one RDF graph, a selection box is displayed w
 
     A sequence of triple patterns that repeat the same subject can be written by specifying the first triple in the normal way followed by a semicolon rather than a period, and subsequent triples can be written as predicate object pairs separated by semicolons, with a period following the last triple in the sequence.
 
-   Execute the following in a SPARQL paragraph.
+    Execute the following in a SPARQL paragraph.
 
      ```
      <copy>%sparql-rdf
@@ -512,9 +515,9 @@ But, if your account has more than one RDF graph, a selection box is displayed w
     Query 6 finds names of writers and directors of movies with Carl Weathers.
     Note the use of nested graph patterns to identify the patterns that are part of the `UNION`.
 
-   SPARQL provides a `UNION` clause to match one or more of several alternative patterns
+    SPARQL provides a `UNION` clause to match one or more of several alternative patterns
 
-   Execute the following in a SPARQL paragraph.
+    Execute the following in a SPARQL paragraph.
 
      ```
      <copy>%sparql-rdf
@@ -568,10 +571,10 @@ But, if your account has more than one RDF graph, a selection box is displayed w
 
     ![Executes the prior query in a RDF paragraph](./images/negation-query.png)
 
-This concludes this lab. Thank you!
+    This concludes this workshop.
 
 ## Acknowledgements
 
-- **Author**- Bronze Martin Solution Engineer, Ethan Shmargad, Matthew McDaniel Solution Engineers, Ramu Murakami Gutierrez Product Manager
-- **Technical Contributor** -  Melliyal Annamalai Distinguished Product Manager, Joao Paiva Consulting Member of Technical Staff, Lavanya Jayapalan Principal User Assistance Developer
-- **Last Updated By/Date** - Ramu Murakami Gutierrez Product Manager, January 2026
+- **Author**- Bronze Martin, Ethan Shmargad, Matthew McDaniel, Solution Engineers, Ramu Murakami Gutierrez, Product Manager
+- **Technical Contributor** -  Melliyal Annamalai, Product Manager, Joao Paiva Consulting Member of Technical Staff, Lavanya Jayapalan Principal User Assistance Developer
+- **Last Updated By/Date** - Denise Myrick, Product Manager, December 2026
